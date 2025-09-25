@@ -94,6 +94,12 @@ export class DataSource extends DataSourceWithBackend<SunflakeState, SunflakeDat
         )
     );
   }
+  getRef(): any {
+    throw new Error('Method not implemented.');
+  }
+  getRequestHeaders() {
+    throw new Error('Method not implemented.');
+  }
 
   private transformMetricFindResponse(frame: DataFrame): MetricFindValue[] {
     const metricValues: MetricFindValue[] = [];
