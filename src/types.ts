@@ -13,6 +13,7 @@ export const EditorMode = {
 }
 
 export interface SunflakeState extends DataQuery {
+  hide: any
   queryText: string
   dataFormat?: string
   editorMode?: string
