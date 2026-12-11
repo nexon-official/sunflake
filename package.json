@@ -77,15 +77,27 @@
     "spawndamnit@2": {
       "cross-spawn": "7.1.2"
     },
-    "uplot": "1.6.32"
+    "uplot": "1.6.32",
+    "@grafana/ui": {
+      "immutable": "4.3.9"
+    },
+    "react-awesome-query-builder": {
+      "immutable": "3.8.4"
+    },
+    "@react-awesome-query-builder/core": {
+      "immutable": "4.3.9"
+    },
+    "sass": {
+      "immutable": "4.3.9"
+    }
   },
   "dependencies": {
     "@emotion/css": "^11.10.6",
     "@grafana/data": "^10.3.3",
-    "@grafana/plugin-ui": "^0.18.0",
-    "@grafana/runtime": "13.4.0",
+    "@grafana/plugin-ui": "^0.7.2",
+    "@grafana/runtime": "10.3.3",
     "@grafana/schema": "10.3.3",
-    "@grafana/ui": "13.4.0",
+    "@grafana/ui": "10.3.3",
     "@react-awesome-query-builder/core": "^6.6.0",
     "@react-awesome-query-builder/ui": "^6.6.0",
     "react": "^18.2.0",
