@@ -77,7 +77,19 @@
     "spawndamnit@2": {
       "cross-spawn": "7.1.2"
     },
-    "uplot": "1.6.32"
+    "uplot": "1.6.32",
+    "@grafana/ui": {
+      "immutable": "4.3.9"
+    },
+    "react-awesome-query-builder": {
+      "immutable": "3.8.4"
+    },
+    "@react-awesome-query-builder/core": {
+      "immutable": "4.3.9"
+    },
+    "sass": {
+      "immutable": "4.3.9"
+    }
   },
   "dependencies": {
     "@emotion/css": "^11.10.6",
