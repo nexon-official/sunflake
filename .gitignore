@@ -31,6 +31,7 @@ sunflake-*.zip
 data/
 
 # Editor
+.vscode/
 .idea
 .eslintcache
 
