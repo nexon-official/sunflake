@@ -59,6 +59,7 @@
     "node": ">=20"
   },
   "overrides": {
+    "lodash": "4.18.1",
     "jsdom": {
       "form-data": "4.0.7"
     },
