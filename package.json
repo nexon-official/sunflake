@@ -83,6 +83,9 @@
     "dompurify": "3.5.1",
     "external-editor": {
       "tmp": "0.2.7"
+    },
+    "react-use": {
+      "js-cookie": "3.0.8"
     }
   },
   "dependencies": {
