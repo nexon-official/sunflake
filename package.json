@@ -80,7 +80,10 @@
       "immutable": "4.3.9"
     },
     "serialize-javascript": "7.1.5",
-    "dompurify": "3.5.1"
+    "dompurify": "3.5.1",
+    "external-editor": {
+      "tmp": "0.2.7"
+    }
   },
   "dependencies": {
     "@emotion/css": "^11.10.6",
