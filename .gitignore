@@ -26,13 +26,12 @@ artifacts/
 work/
 ci/
 e2e-results/
-**/cypress/videos
-**/cypress/report.json
 sunflake/
 sunflake-*.zip
 data/
 
 # Editor
+.vscode/
 .idea
 .eslintcache
 
