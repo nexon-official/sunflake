@@ -78,7 +78,8 @@
     },
     "sass": {
       "immutable": "4.3.9"
-    }
+    },
+    "serialize-javascript": "7.1.5"
   },
   "dependencies": {
     "@emotion/css": "^11.10.6",
