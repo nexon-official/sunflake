@@ -89,6 +89,9 @@
     },
     "@typescript-eslint/typescript-estree@6.21.0": {
       "minimatch": "11.0.13"
+    },
+    "tty-table": {
+      "csv": "6.6.4"
     }
   },
   "dependencies": {
