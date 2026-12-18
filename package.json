@@ -86,6 +86,9 @@
     },
     "react-use": {
       "js-cookie": "3.0.8"
+    },
+    "@typescript-eslint/typescript-estree@6.21.0": {
+      "minimatch": "11.0.13"
     }
   },
   "dependencies": {
