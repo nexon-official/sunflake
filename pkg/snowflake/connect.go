@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	gs "github.com/snowflakedb/gosnowflake"
+	gs "github.com/snowflakedb/gosnowflake/v2"
 )
 
 type ConnectionPoolConfig struct {
