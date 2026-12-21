@@ -11,7 +11,7 @@ import (
 	"github.com/grafana/grafana-plugin-sdk-go/backend/log"
 
 	sf "github.com/nexon/sunflake/pkg/snowflake"
-	gs "github.com/snowflakedb/gosnowflake"
+	gs "github.com/snowflakedb/gosnowflake/v2"
 )
 
 type datasourceModel struct {
