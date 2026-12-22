@@ -100,7 +100,8 @@
     },
     "tty-table": {
       "csv": "6.6.4"
-    }
+    },
+    "moment": "2.31.0"
   },
   "dependencies": {
     "@emotion/css": "^11.10.6",
