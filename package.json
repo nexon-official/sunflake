@@ -103,7 +103,8 @@
     },
     "moment": "2.31.0",
     "i18next": "26.3.4",
-    "react-i18next": "13.0.0"
+    "react-i18next": "13.0.0",
+    "postcss-selector-parser": "6.1.6"
   },
   "dependencies": {
     "@emotion/css": "^11.10.6",
